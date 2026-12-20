@@ -1,0 +1,63 @@
+{
+    "model_name": "Logistic Regression",
+    "threshold": 0.16582237853877613,
+    "default_threshold": 0.5,
+    "features": [
+        "gender",
+        "SeniorCitizen",
+        "Partner",
+        "Dependents",
+        "tenure",
+        "PhoneService",
+        "MultipleLines",
+        "InternetService",
+        "OnlineSecurity",
+        "OnlineBackup",
+        "DeviceProtection",
+        "TechSupport",
+        "StreamingTV",
+        "StreamingMovies",
+        "Contract",
+        "PaperlessBilling",
+        "PaymentMethod",
+        "MonthlyCharges",
+        "TotalCharges",
+        "TotalServices"
+    ],
+    "numerical_features": [
+        "tenure",
+        "MonthlyCharges",
+        "TotalCharges",
+        "TotalServices"
+    ],
+    "categorical_features": [
+        "gender",
+        "SeniorCitizen",
+        "Partner",
+        "Dependents",
+        "PhoneService",
+        "MultipleLines",
+        "InternetService",
+        "OnlineSecurity",
+        "OnlineBackup",
+        "DeviceProtection",
+        "TechSupport",
+        "StreamingTV",
+        "StreamingMovies",
+        "Contract",
+        "PaperlessBilling",
+        "PaymentMethod"
+    ],
+    "service_columns": [
+        "PhoneService",
+        "OnlineSecurity",
+        "OnlineBackup",
+        "DeviceProtection",
+        "TechSupport",
+        "StreamingTV",
+        "StreamingMovies"
+    ],
+    "training_samples": 5634,
+    "testing_samples": 1409,
+    "sklearn_version": "1.7.2"
+}
